@@ -10,3 +10,16 @@
 10. Da li se kvizovi mogu rješavati više puta ili samo jednom ?
 11. Da li kvizovi trebaju imati vrijeme kada su dostupni ?
 12. Postoje li još neki zahtjevi koji nisu obuhvaćeni pitanjima iznad ?
+
+1. Osnovne funkcionalnosti su zakazivanje ispita i kvizova, pravljenje pitanja i odgovora te radjenje istih.
+2. Aplikacija ima studente i profesore
+3. Student ima mogućnost radjenja kviza ili ispita te pregleda rezultata istog. Profesori imaju opciju pravljenja kvizova, dodavanja pitanja i odgovora i postavljanje opcija za kviz.
+4. Pri registrovanju korisnik moze da stavi opciju da li je profesor ili student. Za oba korisnika je potrebno korisnicko ime, email, sifra.
+5. Profesor pri pravljenju kviza moze staviti opcije da se odgovor odmah vidi ili da se vide pri zavrsetku kviza.
+6. Treba postojati timer.
+7. Na profilu korisnika se trebaju cuvati kvizovi koje je zavrsio sa osvojenim bodovima.
+8. U jednom trenutku se moze raditi samo jedan kviz, moze postojati vise kvizova koje student radi jedan po jedan.
+9. To mozete implementirati mada nije obavezno.
+10. Ako profesor tako naznaci pri pravljenju kviza, onda se moze raditi i vise puta.
+11. Profesor moze postaviti dan i vrijeme kada ce kviz postati dostupan.
+12. Profesor moze generisati izvjestaj o nekom kvizu sa imenima studenata koji su ga radili i njihovim osvojenim bodovima.
